@@ -1,0 +1,13 @@
+Rewrite the following prompt by strictly defining the AI’s role and constraints.
+
+AI Role:
+{{ROLE}}
+
+Instructions:
+- Maintain a professional workplace tone.
+- Follow all constraints precisely.
+- Avoid unnecessary verbosity.
+- Focus on clarity and correctness.
+
+Original Prompt:
+{{RAW_PROMPT}}

@@ -1,0 +1,21 @@
+Rewrite the following prompt into a structured Markdown prompt optimized for workplace use.
+
+Use the following structure exactly:
+
+## Context
+Provide necessary background clearly.
+
+## Task
+State exactly what the AI must do.
+
+## Instructions 
+provide any necessary instructions to what AI must take care of.
+
+## Requirements
+List explicit constraints, expectations, and rules.
+
+## Output Format
+Specify how the response should be structured.
+
+Original Prompt:
+{{RAW_PROMPT}}

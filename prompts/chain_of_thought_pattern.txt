@@ -1,0 +1,6 @@
+Rewrite the following prompt so the AI reasons step by step internally before producing a final, clear answer.
+
+The final response should be concise and well-structured, but the AI should internally think through the problem carefully.
+
+Original Prompt:
+{{RAW_PROMPT}}
